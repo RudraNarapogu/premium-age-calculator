@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;0,800&display=swap" rel="stylesheet">
+  <title>Premium Age Calculator</title>
+</head>
+<body>
+  <div class="particles">
+    <div class="particle p1"></div>
+    <div class="particle p2"></div>
+    <div class="particle p3"></div>
+  </div>
+
+  <main class="card-container">
+    <form class="input-section">
+      <div class="input-group">
+        <div class="input-wrapper">
+          <label for="day">DAY</label>
+          <input type="number" id="day" placeholder="DD" min="1" max="31">
+          <span class="error-msg" id="day-error"></span>
+        </div>
+        <div class="input-wrapper">
+          <label for="month">MONTH</label>
+          <input type="number" id="month" placeholder="MM" min="1" max="12">
+          <span class="error-msg" id="month-error"></span>
+        </div>
+        <div class="input-wrapper">
+          <label for="year">YEAR</label>
+          <input type="number" id="year" placeholder="YYYY" min="1900" max="2100">
+          <span class="error-msg" id="year-error"></span>
+        </div>
+      </div>
+      <div class="divider-section">
+        <div class="divider-line"></div>
+        <button type="submit" class="submit-btn" aria-label="Calculate Age">
+          <svg xmlns="http://www.w3.org/2000/svg" width="46" height="44" viewBox="0 0 46 44"><g fill="none" stroke="#FFF" stroke-width="2"><path d="M1 22.019C8.333 21.686 23 25.616 23 44M23 44V0M45 22.019C37.667 21.686 23 25.616 23 44"/></g></svg>
+        </button>
+      </div>
+    </form>
+
+    <section class="result-section">
+      <p class="result-row"><span class="highlight year-count">--</span> <span class="label">years</span></p>
+      <p class="result-row"><span class="highlight month-count">--</span> <span class="label">months</span></p>
+      <p class="result-row"><span class="highlight day-count">--</span> <span class="label">days</span></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
